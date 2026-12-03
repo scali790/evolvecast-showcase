@@ -2,6 +2,10 @@
 
 **Personalized audio learning sessions for people building and running businesses.**
 
+![Illustrative lesson · listen to the audio preview on the product site](assets/workflow-mockup.svg)
+
+*Illustrative mockup with fictional data. It shows the workflow, not a screenshot of the product.*
+
 [Visit EvolveCast and find the audio preview](https://www.evolvecast.ai/) · [Explore a sample topic: mental models for founders](https://www.evolvecast.ai/skills/mental-models-for-founders/)
 
 ## The problem
